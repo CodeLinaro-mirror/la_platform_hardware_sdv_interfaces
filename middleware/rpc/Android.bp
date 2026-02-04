@@ -1,0 +1,82 @@
+//
+// Copyright (C) 2026 The Android Open Source Project
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+//
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+aidl_interface_defaults {
+    name: "sdv_rpc_aidl_defaults",
+    host_supported: false,
+    system_ext_specific: true,
+}
+
+aidl_interface {
+    // This public interface is for the SDV Service Discovery SDK that
+    // registers/unregisters services.
+    name: "google.sdv.rpc",
+    defaults: [
+        "sdv_rpc_aidl_defaults",
+    ],
+    srcs: ["google/sdv/rpc/*.aidl"],
+    imports: [
+        "google.sdv.service_discovery.common-V2",
+        "google.sdv.identity-V2",
+    ],
+    stability: "vintf",
+    owner: "google",
+    backend: {
+        rust: {
+            enabled: true,
+            apex_available: [
+                "//apex_available:platform",
+                "//apex_available:anyapex",
+            ],
+        },
+        ndk: {
+            enabled: true,
+            apex_available: [
+                "//apex_available:anyapex",
+                "//apex_available:platform",
+            ],
+        },
+        cpp: {
+            enabled: true,
+        },
+        java: {
+            enabled: false,
+        },
+    },
+    product_available: true,
+    vendor_available: true,
+    min_sdk_version: "34",
+    frozen: false,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [
+                "google.sdv.service_discovery.common-V1",
+                "google.sdv.identity-V1",
+            ],
+        },
+    ],
+
+}
+
+filegroup {
+    name: "rpc_agent_vintf_fragments",
+    srcs: ["google.sdv.rpc-service.xml"],
+}
