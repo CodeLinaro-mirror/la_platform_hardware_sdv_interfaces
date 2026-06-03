@@ -25,7 +25,6 @@ cc_defaults {
     vendor_available: true,
     visibility: [
         "//hardware/sdv:__subpackages__",
-        "//system/software_defined_vehicle/core_services/sdv_comms:__subpackages__",
         "//system/software_defined_vehicle/samples/sdv_gateway/dt",
     ],
     apex_available: [

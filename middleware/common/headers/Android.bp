@@ -18,7 +18,6 @@ package {
     default_applicable_licenses: ["Android-Apache-2.0"],
     default_team: "trendy_team_automotive",
     default_visibility: [
-        "//system/software_defined_vehicle/core_services/sdv_comms:__subpackages__",
         "//hardware/sdv/interfaces/middleware:__subpackages__",
     ],
 }
