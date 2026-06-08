@@ -23,7 +23,6 @@ aidl_interface {
     name: "google.sdv.data_tunnel",
     vendor_available: true,
     product_available: true,
-    system_ext_specific: true,
     visibility: [
         "//system/tools/aidl/build",
         "//system/software_defined_vehicle/middleware:__subpackages__",
@@ -101,5 +100,4 @@ filegroup {
 vintf_fragment {
     name: "google.sdv.data_tunnel-service.xml",
     src: "google.sdv.data_tunnel-service.xml",
-    system_ext_specific: true,
 }

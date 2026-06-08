@@ -18,9 +18,9 @@ package {
     default_applicable_licenses: ["Android-Apache-2.0"],
 }
 
-filegroup {
-    name: "sdv_vpm_agent_vintf_fragments",
-    srcs: ["google.sdv.vpm-service.xml"],
+vintf_fragment {
+    name: "google.sdv.vpm-service.xml",
+    src: "google.sdv.vpm-service.xml",
 }
 
 aidl_interface {
@@ -65,7 +65,6 @@ aidl_interface {
     },
     host_supported: true,
     vendor_available: true,
-    system_ext_specific: true,
     min_sdk_version: "34",
     frozen: true,
     versions_with_info: [
