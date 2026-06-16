@@ -22,7 +22,6 @@ aidl_interface {
         "google/sdv/someip_load_indicators/*.aidl",
     ],
     stability: "vintf",
-    system_ext_specific: true,
     owner: "google",
     backend: {
         java: {
@@ -54,7 +53,7 @@ aidl_interface {
 
 }
 
-filegroup {
-    name: "sdv_someip_broker_agent_vintf_fragments",
-    srcs: ["google.sdv.someip_load_indicators.xml"],
+vintf_fragment {
+    name: "google.sdv.someip_load_indicators.xml",
+    src: "google.sdv.someip_load_indicators.xml",
 }

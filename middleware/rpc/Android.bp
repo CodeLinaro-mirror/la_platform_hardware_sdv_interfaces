@@ -21,7 +21,6 @@ package {
 aidl_interface_defaults {
     name: "sdv_rpc_aidl_defaults",
     host_supported: false,
-    system_ext_specific: true,
 }
 
 aidl_interface {
@@ -87,4 +86,15 @@ aidl_interface {
 filegroup {
     name: "rpc_agent_vintf_fragments",
     srcs: ["google.sdv.rpc-service.xml"],
+}
+
+vintf_fragment {
+    name: "google.sdv.rpc-service.xml",
+    src: "google.sdv.rpc-service.xml",
+}
+
+vintf_fragment {
+    name: "google.sdv.rpc-service.xml-vendor",
+    src: "google.sdv.rpc-service-vendor.xml",
+    vendor: true,
 }

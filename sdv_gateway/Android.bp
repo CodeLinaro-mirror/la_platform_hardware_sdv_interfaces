@@ -23,7 +23,6 @@ aidl_interface {
     name: "google.sdv.gateway",
     vendor_available: true,
     product_available: true,
-    system_ext_specific: true,
     srcs: ["google/sdv/gateway/**/*.aidl"],
     imports: [
         "android.hardware.common.fmq-V1",
@@ -98,7 +97,6 @@ aidl_interface {
     name: "google.sdv.privileged.gatewaynetworking",
     vendor_available: true,
     product_available: true,
-    system_ext_specific: true,
     srcs: ["google/sdv/privileged/gatewaynetworking/*.aidl"],
     stability: "vintf",
     owner: "google",
@@ -142,7 +140,6 @@ aidl_interface {
     name: "google.sdv.privileged.identity",
     vendor_available: true,
     product_available: true,
-    system_ext_specific: true,
     srcs: ["google/sdv/privileged/identity/*.aidl"],
     imports: [
         "google.sdv.identity-V2",
@@ -185,7 +182,6 @@ aidl_interface {
     name: "google.sdv.privileged.service_discovery",
     vendor_available: true,
     product_available: true,
-    system_ext_specific: true,
     srcs: ["google/sdv/privileged/service_discovery/*.aidl"],
     imports: [
         "google.sdv.service_discovery.common-V2",
@@ -250,16 +246,14 @@ filegroup {
     ],
 }
 
-// Used by /system_ext modules
+// Used by /system modules
 vintf_fragment {
     name: "google.sdv.privileged.gatewaynetworking.xml",
     src: "google.sdv.privileged.gatewaynetworking.xml",
-    system_ext_specific: true,
 }
 
-// Used by /system_ext modules
+// Used by /system modules
 vintf_fragment {
     name: "google.sdv.gateway.xml",
     src: "google.sdv.gateway.xml",
-    system_ext_specific: true,
 }
