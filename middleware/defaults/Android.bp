@@ -29,8 +29,6 @@ cc_defaults {
     ],
     apex_available: [
         "//apex_available:platform",
-        // TODO: b/478278157 - remove the legacy one once all names are migrated
-        "com.sdv.*",
-        "com.?.sdv.*",
+        "//apex_available:anyapex",
     ],
 }
