@@ -25,7 +25,6 @@ aidl_interface {
         "google/sdv/telemetry/configurable_publisher/*.aidl",
     ],
     product_available: true,
-    vendor_available: true,
     stability: "vintf",
     owner: "google",
     backend: {
