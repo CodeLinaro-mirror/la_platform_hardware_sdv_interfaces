@@ -20,7 +20,6 @@ package google.sdv.telemetry.configurable_publisher;
  * Exhaustive list of all status codes supported by the Configurable Publisher Service.
  */
 @Backing(type="int")
-@VintfStability
 enum ConfigurablePublisherStatusCodes {
 
     /**

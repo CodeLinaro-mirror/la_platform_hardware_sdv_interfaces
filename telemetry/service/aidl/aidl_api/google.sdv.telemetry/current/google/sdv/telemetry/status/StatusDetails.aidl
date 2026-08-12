@@ -32,7 +32,6 @@
 // later when a module using the interface is updated, e.g., Mainline modules.
 
 package google.sdv.telemetry.status;
-@VintfStability
 union StatusDetails {
     google.sdv.telemetry.status.StatusDetails
             .AggregationPublisherErrorDetails aggregationPublisherErrorDetails;
@@ -44,33 +43,27 @@ union StatusDetails {
             .MetricsReportGeneratorErrorDetails metricsReportGeneratorErrorDetails;
     google.sdv.telemetry.status.StatusDetails.ServiceErrorDetails serviceErrorDetails;
     google.sdv.telemetry.status.StatusDetails.FileIOErrorDetails fileIOErrorDetails;
-    @VintfStability
     parcelable AggregationPublisherErrorDetails {
         @utf8InCpp String metricsConfigUUID;
         @utf8InCpp String publisherName;
         @utf8InCpp String fieldName;
     }
-    @VintfStability
     parcelable ServicePublisherErrorDetails {
         @utf8InCpp String metricsConfigUUID;
         @utf8InCpp String publisherName;
     }
-    @VintfStability
     parcelable ConditionalTriggerErrorDetails {
         @utf8InCpp String metricsConfigUUID;
         @utf8InCpp String triggerName;
     }
-    @VintfStability
     parcelable MetricsReportGeneratorErrorDetails {
         @utf8InCpp String metricsConfigUUID;
         @utf8InCpp String metricsReportName;
         @utf8InCpp String fieldName;
     }
-    @VintfStability
     parcelable ServiceErrorDetails {
         @utf8InCpp String serviceName;
     }
-    @VintfStability
     parcelable FileIOErrorDetails {
         @utf8InCpp String path;
     }

@@ -27,7 +27,6 @@ aidl_interface {
         "google/sdv/telemetry/**/*.aidl",
     ],
     product_available: true,
-    stability: "vintf",
     owner: "google",
     backend: {
         java: {
@@ -50,9 +49,4 @@ aidl_interface {
             imports: [],
         },
     ],
-}
-
-vintf_fragment {
-    name: "google.sdv.telemetry-service.xml",
-    src: "google.sdv.telemetry-service.xml",
 }

@@ -24,7 +24,6 @@ import google.sdv.telemetry.status.TelemetryServiceStatusCodes;
  * which are sent back to the client
  */
 
-@VintfStability
 parcelable TelemetryServiceStatus {
     // Unique status ID
     long id;

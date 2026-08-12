@@ -32,7 +32,6 @@
 // later when a module using the interface is updated, e.g., Mainline modules.
 
 package google.sdv.telemetry.status;
-@VintfStability
 parcelable TelemetryServiceStatus {
     long id;
     google.sdv.telemetry.status.TelemetryServiceStatusCodes code;

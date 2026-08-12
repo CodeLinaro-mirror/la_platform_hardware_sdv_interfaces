@@ -20,7 +20,6 @@ package google.sdv.telemetry.status;
  * Exhaustive list of all status codes supported by the telemetry service.
  */
 @Backing(type="int")
-@VintfStability
 enum TelemetryServiceStatusCodes {
 
     /**
