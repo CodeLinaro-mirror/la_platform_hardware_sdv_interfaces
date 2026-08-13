@@ -32,7 +32,6 @@
 // later when a module using the interface is updated, e.g., Mainline modules.
 
 package google.sdv.telemetry;
-@VintfStability
 parcelable MetricsReportInfo {
   @utf8InCpp String configUuid;
   @utf8InCpp String reportUuid;

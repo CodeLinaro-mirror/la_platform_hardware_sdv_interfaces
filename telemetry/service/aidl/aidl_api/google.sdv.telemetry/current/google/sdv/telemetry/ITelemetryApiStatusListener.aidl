@@ -32,7 +32,6 @@
 // later when a module using the interface is updated, e.g., Mainline modules.
 
 package google.sdv.telemetry;
-@VintfStability
 interface ITelemetryApiStatusListener {
     oneway void sendStatus(in int apiCallId,
             in google.sdv.telemetry.status.TelemetryServiceStatusCodes statusCode,

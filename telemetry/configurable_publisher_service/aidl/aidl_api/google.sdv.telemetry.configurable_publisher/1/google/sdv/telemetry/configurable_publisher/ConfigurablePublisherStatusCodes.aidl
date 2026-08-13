@@ -32,7 +32,7 @@
 // later when a module using the interface is updated, e.g., Mainline modules.
 
 package google.sdv.telemetry.configurable_publisher;
-@Backing(type="int") @VintfStability
+@Backing(type="int")
 enum ConfigurablePublisherStatusCodes {
   CONFIGURABLE_PUBLISHER_REGISTRY_SUCCESS = 200,
   SEND_DATA_DESERIALIZATION_FAILED = 400,

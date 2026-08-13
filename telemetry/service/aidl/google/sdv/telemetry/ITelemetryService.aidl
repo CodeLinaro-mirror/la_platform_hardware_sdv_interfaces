@@ -31,7 +31,6 @@ import google.sdv.telemetry.MetricsReportInfo;
  * the Data logger
  *
  */
-@VintfStability
 interface ITelemetryService {
     /**
      * Adds telemetry MetricsConfigs to TelemetryService.

@@ -23,7 +23,6 @@ import google.sdv.telemetry.status.TelemetryServiceStatusCodes;
  * Enables clients to receive info of ready telemetry reports.
  */
 
-@VintfStability
 oneway interface ITelemetryReadyReportsInfoListener {
     /**
      * Called by telemetry service to provide finished reports info.

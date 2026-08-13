@@ -33,7 +33,6 @@
 
 package google.sdv.telemetry.status;
 @Backing(type="int")
-@VintfStability
 enum TelemetryServiceStatusCodes {
     TELEMETRY_SERVICE_API_CALL_SUCCESS = 200,
     METRICS_CONFIG_INVALID_CONFIG_UUID = 400,

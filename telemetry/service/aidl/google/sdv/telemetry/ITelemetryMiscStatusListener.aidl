@@ -21,7 +21,6 @@ import google.sdv.telemetry.status.TelemetryServiceStatus;
 /**
  * Enables clients to receive miscellaneous statuses
  */
-@VintfStability
 oneway interface ITelemetryMiscStatusListener {
     /**
      * Called by telemetry service to send miscellaneous statuses back to client

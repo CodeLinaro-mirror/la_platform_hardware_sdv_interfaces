@@ -25,7 +25,6 @@ aidl_interface {
         "google/sdv/telemetry/configurable_publisher/*.aidl",
     ],
     product_available: true,
-    stability: "vintf",
     owner: "google",
     backend: {
         java: {
@@ -52,9 +51,4 @@ aidl_interface {
             imports: [],
         },
     ],
-}
-
-vintf_fragment {
-    name: "google.sdv.telemetry.configurable_publisher-service.xml",
-    src: "google.sdv.telemetry.configurable_publisher-service.xml",
 }
