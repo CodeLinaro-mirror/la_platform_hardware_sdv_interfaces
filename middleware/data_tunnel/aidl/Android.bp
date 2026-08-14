@@ -31,6 +31,7 @@ aidl_interface {
         "//system/software_defined_vehicle/sdv_gateway:__subpackages__",
         "//hardware/sdv/interfaces/middleware:__subpackages__",
         "//hardware/sdv/interfaces/sdv_gateway:__subpackages__",
+        "//test/sts:__subpackages__",
     ],
     srcs: [
         "google/sdv/data_tunnel/*.aidl",
