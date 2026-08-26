@@ -34,6 +34,7 @@ aidl_interface {
         rust: {
             gen_mockall: true,
             enabled: true,
+            min_sdk_version: "34",
             apex_available: [
                 "//apex_available:platform",
                 "//apex_available:anyapex",
@@ -87,6 +88,7 @@ aidl_interface {
     backend: {
         rust: {
             enabled: true,
+            min_sdk_version: "34",
             apex_available: [
                 "//apex_available:platform",
                 "//apex_available:anyapex",
@@ -138,6 +140,7 @@ aidl_interface {
         rust: {
             enabled: true,
             gen_mockall: true,
+            min_sdk_version: "34",
             apex_available: [
                 "//apex_available:platform",
                 "//apex_available:anyapex",
